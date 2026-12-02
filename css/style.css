@@ -10,7 +10,6 @@ body{
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    background-color: #eeeeee;
     font-family: Arial, Helvetica, sans-serif;
     color: #222222;
 }
@@ -36,7 +35,7 @@ main{
 }
 .main_wrap, .history_wrap{
     background-color: white;
-    border: 1px solid #cccccc;
+    border: 2px solid #263b63;
     padding: 25px;
     margin-bottom: 25px;
 }
@@ -55,13 +54,12 @@ main{
 }
 select{
     padding: 10px;
-    border: 1px solid #999999;
-    border-radius: 5px;
+    border: 1px solid #263b63;
     font-family: Arial, Helvetica, sans-serif;
 }
 .text_wrap{
-    background-color: #f4f6fa;
-    border: 1px solid #d5dbe5;
+    background-color: white;
+    border: 1px solid #263b63;
     padding: 20px;
     margin-bottom: 20px;
 }
@@ -112,17 +110,17 @@ textarea{
     width: 100%;
     padding: 15px;
     resize: vertical;
-    border: 1px solid #999999;
-    border-radius: 5px;
+    border: 1px solid #263b63;
     font-size: 16px;
     font-family: Arial, Helvetica, sans-serif;
 }
 textarea:focus, select:focus{
-    outline: 2px solid #9aafe8;
+    outline: 1px solid #263b63;
 }
 #info{
     color: #777777;
     font-size: 13px;
+    padding: 5px;
 }
 .stat_wrap{
     display: flex;
@@ -132,11 +130,10 @@ textarea:focus, select:focus{
 .stat{
     width: 100%;
     padding: 15px;
-    border: 1px solid #cccccc;
-    background-color: #fafafa;
+    border: 1px solid #263b63;
+    background-color: white;
 }
 .stat p{
-    color: #666666;
     margin-bottom: 8px;
 }
 .stat h2{
@@ -154,7 +151,6 @@ button{
     background-color: #263b63;
     color: white;
     border: none;
-    border-radius: 5px;
     cursor: pointer;
     font-family: Arial, Helvetica, sans-serif;
 }
@@ -183,13 +179,15 @@ table{
     border-collapse: collapse;
     text-align: left;
 }
-th, td{
-    border: 1px solid #cccccc;
+td{
+    border: 1px solid #263b63;
     padding: 12px;
 }
 th{
+    border: 1px solid #cccccc;
     background-color: #263b63;
     color: white;
+    padding: 12px;
 }
 td{
     font-size: 14px;

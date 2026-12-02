@@ -18,20 +18,18 @@
             <div class="top_wrap">
                 <h2>Тренировка</h2>
                 <div class="select_wrap">
-                    <label for="text_select">Выбери текст:</label>
+                    <label for="text_select">Выберите текст:</label>
                     <select id="text_select">
-                        <option value="0">Текст 1 — Утро в городе</option>
-                        <option value="1">Текст 2 — Сила привычки</option>
-                        <option value="2">Текст 3 — Путешествие</option>
-                        <option value="3">Текст 4 — Технологии</option>
-                        <option value="4">Текст 5 — Книга</option>
-                        <option value="5">Текст 6 — Маленькие шаги</option>
+                        <option value="0">Текст 1. Иван Иванович</option>
+                        <option value="1">Текст 2. Привычки</option>
+                        <option value="2">Текст 3. Путешествие</option>
+                        <option value="3">Текст 4. Гений</option>
+                        <option value="4">Текст 5. Книга</option>
                     </select>
                 </div>
             </div>
 
             <div class="text_wrap">
-                <h3>Текст для набора</h3>
                 <div id="text" class="text"></div>
                 <div class="legend">
                     <span class="green">Правильно</span>
@@ -39,11 +37,12 @@
                     <span class="current">Текущий символ</span>
                 </div>
             </div>
+            <div id="info" class="info">
+                Таймер начнётся после первого символа
+            </div>
 
             <div class="input_wrap">
-                <label for="user_text">Набирай текст здесь:</label>
-                <textarea id="user_text" rows="5" placeholder="Начни печатать..."></textarea>
-                <p id="info">Таймер начнётся после первого символа</p>
+                <textarea id="user_text" rows="5" placeholder="Начните печатать..."></textarea>
             </div>
 
             <div class="stat_wrap">
